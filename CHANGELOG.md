@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.4.3](https://github.com/Charg/technitium-kube-operator/compare/v1.4.2...v1.4.3) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#152](https://github.com/Charg/technitium-kube-operator/issues/152)) ([ea68582](https://github.com/Charg/technitium-kube-operator/commit/ea685829c041c769bb732e519d20e075d79a8857))
+* **deps:** update kubernetes packages ([#161](https://github.com/Charg/technitium-kube-operator/issues/161)) ([dfd44d5](https://github.com/Charg/technitium-kube-operator/commit/dfd44d584e57e06038c04ba42c8d1ee92bc71048))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#149](https://github.com/Charg/technitium-kube-operator/issues/149)) ([0196f0d](https://github.com/Charg/technitium-kube-operator/commit/0196f0d6b747a4465236e413cedde74615c43ac0))
+
 ## [1.4.2](https://github.com/Charg/technitium-kube-operator/compare/v1.4.1...v1.4.2) (2026-11-09)
 
 
